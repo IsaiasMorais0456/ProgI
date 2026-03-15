@@ -1,0 +1,36 @@
+﻿@model IDictionary<string, double>
+
+<h2>Notas dos aluninhos favoritos do Mau Mau</h2>
+
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>Nome do arrombado</th>
+            <th>Nota do corno</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var item in Model)
+        {
+            <tr>
+                <td>@item.Key</td>
+                <td>@item.Value</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+
+<h3>Relatório Final</h3>
+
+<div>
+    <p> Média da turma: @(((double)ViewBag.Avarage).ToString("F2")) </p>
+    <p> Maior nota: @(((double)ViewBag.Max).ToString("F2")) </p>
+    <p> Menor nota: @(((double)ViewBag.Min).ToString("F2")) </p>
+    <p>Quantidade de aprovados (nota ≥ 7): <strong>@ViewBag.Aprovado</strong></p>
+    <p>Quantidade em recuperação (5 ≤ nota &lt; 7): <strong>@ViewBag.Recovery</strong></p>
+    <p>Quantidade de reprovados (nota &lt; 5): <strong>@ViewBag.Failed</strong></p>
+</div>
+
+</div>

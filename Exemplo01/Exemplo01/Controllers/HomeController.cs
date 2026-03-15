@@ -1,6 +1,7 @@
 using System.Diagnostics;
 using System.Runtime.CompilerServices;
 using Exemplo01.Models;
+using System.Linq; 
 using Microsoft.AspNetCore.Mvc;
 
 namespace Exemplo01.Controllers
@@ -33,7 +34,6 @@ namespace Exemplo01.Controllers
 
             return View("Variables", retorno);
         }
-
 
         [HttpGet]
         public IActionResult Isaias()
@@ -98,7 +98,40 @@ namespace Exemplo01.Controllers
 
         }
 
+        [HttpGet]
+        public IActionResult NotasAlunos()
+        {
+            var notas = new Dictionary<string, double>
+            {
+                ["Isaias"] = 6.7,
+                ["Kaue"] = 5,
+                ["Marcos"] = 7,
+                ["Joao"] = 7.5
+            };
 
+            ViewBag.Media = notas.Values.Average();
+            ViewBag.Maior = notas.Values.Max();
+            ViewBag.Menor = notas.Values.Min();
+
+            // Verifica aprovação por aluno (>= 7.0)
+            var aprovados = new Dictionary<string, bool>();
+            var reprovados = new Dictionary<string, bool>();
+            var recuperacao = new Dictionary<string, bool>();
+
+            foreach (var kvp in notas)
+            {
+                aprovados.Add(kvp.Key, kvp.Value >= 7.0);
+                reprovados.Add(kvp.Key, kvp.Value < 7.0);
+                recuperacao.Add(kvp.Key, kvp.Value < 5.0);
+            }
+
+            ViewBag.Aprovados = aprovados;
+            ViewBag.Aprovados = reprovados;
+            ViewBag.Aprovados = recuperacao;
+            //{ notas.Values.Max()}
+
+            return View(notas);
+        }
 
         public IActionResult Privacy()
         {

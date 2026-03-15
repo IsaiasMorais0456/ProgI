@@ -1,0 +1,16 @@
+# --- Pastas de Compilação ---
+bin/
+obj/
+publish/
+
+# --- Visual Studio ---
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+    
+# --- Dependências de pacotes ---
+packages/
+*.nuget.props
+*.nuget.targets
