@@ -3,6 +3,22 @@
   "WorkspaceRootPath": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{A3F66986-A899-4250-943D-37CADEAF357B}|Catalogo\\Catalogo.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o 2026\\prog i\\exemplo01\\catalogo\\casa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3F66986-A899-4250-943D-37CADEAF357B}|Catalogo\\Catalogo.csproj|solutionrelative:catalogo\\casa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3F66986-A899-4250-943D-37CADEAF357B}|Catalogo\\Catalogo.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o 2026\\prog i\\exemplo01\\catalogo\\apartamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3F66986-A899-4250-943D-37CADEAF357B}|Catalogo\\Catalogo.csproj|solutionrelative:catalogo\\apartamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A3F66986-A899-4250-943D-37CADEAF357B}|Catalogo\\Catalogo.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o 2026\\prog i\\exemplo01\\catalogo\\imovel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A3F66986-A899-4250-943D-37CADEAF357B}|Catalogo\\Catalogo.csproj|solutionrelative:catalogo\\imovel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{19EED35A-1B32-4FB7-B05C-A4E895C81FCA}|SaleOrder\\SaleOrder.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o 2026\\prog i\\exemplo01\\saleorder\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{19EED35A-1B32-4FB7-B05C-A4E895C81FCA}|SaleOrder\\SaleOrder.csproj|solutionrelative:saleorder\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{A7B14C03-7D7C-9445-6C7B-CEC129617FD4}|Exemplo01\\Exemplo01.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o 2026\\prog i\\exemplo01\\exemplo01\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{A7B14C03-7D7C-9445-6C7B-CEC129617FD4}|Exemplo01\\Exemplo01.csproj|solutionrelative:exemplo01\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -38,21 +54,20 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 6,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 4,
               "Title": "HomeController.cs",
               "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Controllers\\HomeController.cs",
               "RelativeDocumentMoniker": "Exemplo01\\Controllers\\HomeController.cs",
               "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Controllers\\HomeController.cs",
               "RelativeToolTip": "Exemplo01\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAACIAAAAAAAAAAAAQwFAAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-02-23T22:35:37.866Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "IsPinned": true
             },
             {
               "$type": "Bookmark",
@@ -73,6 +88,57 @@
             {
               "$type": "Document",
               "DocumentIndex": 1,
+              "Title": "Apartamento.cs",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Catalogo\\Apartamento.cs",
+              "RelativeDocumentMoniker": "Catalogo\\Apartamento.cs",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Catalogo\\Apartamento.cs",
+              "RelativeToolTip": "Catalogo\\Apartamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:34:49.5Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Casa.cs",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Catalogo\\Casa.cs",
+              "RelativeDocumentMoniker": "Catalogo\\Casa.cs",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Catalogo\\Casa.cs",
+              "RelativeToolTip": "Catalogo\\Casa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:33:21.067Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Imovel.cs",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Catalogo\\Imovel.cs",
+              "RelativeDocumentMoniker": "Catalogo\\Imovel.cs",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Catalogo\\Imovel.cs",
+              "RelativeToolTip": "Catalogo\\Imovel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:25:31.059Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\SaleOrder\\Customer.cs",
+              "RelativeDocumentMoniker": "SaleOrder\\Customer.cs",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\SaleOrder\\Customer.cs",
+              "RelativeToolTip": "SaleOrder\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-23T23:00:03.057Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "HomeController1.cs",
               "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Controllers\\HomeController1.cs",
               "RelativeDocumentMoniker": "Exemplo01\\Controllers\\HomeController1.cs",
@@ -80,12 +146,11 @@
               "RelativeToolTip": "Exemplo01\\Controllers\\HomeController1.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-02T23:23:24.888Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-03-02T23:23:24.888Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "_Layout.cshtml",
               "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Views\\Shared\\_Layout.cshtml",
               "RelativeDocumentMoniker": "Exemplo01\\Views\\Shared\\_Layout.cshtml",
@@ -97,7 +162,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 7,
               "Title": "Dictionary.cshtml",
               "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Views\\Home\\Dictionary.cshtml",
               "RelativeDocumentMoniker": "Exemplo01\\Views\\Home\\Dictionary.cshtml",
@@ -109,7 +174,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "Numbers.cshtml",
               "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Views\\Home\\Numbers.cshtml",
               "RelativeDocumentMoniker": "Exemplo01\\Views\\Home\\Numbers.cshtml",
@@ -121,7 +186,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 8,
               "Title": "Isaias.cshtml",
               "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Views\\Home\\Isaias.cshtml",
               "RelativeDocumentMoniker": "Exemplo01\\Views\\Home\\Isaias.cshtml",
@@ -133,7 +198,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "Variables.cshtml",
               "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Exemplo01\\Exemplo01\\Views\\Home\\Variables.cshtml",
               "RelativeDocumentMoniker": "Exemplo01\\Views\\Home\\Variables.cshtml",

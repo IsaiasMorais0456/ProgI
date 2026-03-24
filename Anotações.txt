@@ -16,3 +16,21 @@ alunos de recuperação (nota = 4,5,6)
 
 retorne um relatório.
 
+
+
+Animais:
+id animal, espécie, Raça, Nome, cor, tamanho, sexo, peso, idade, status
+
+Atendimentos:
+id atendimento, duração, data, hora, id animal, id veterinário, sintomas, diagnóstico, observações, status atendimento, peso atual
+
+Veterinários:
+Nome, especialidade, CRMV, telefone, email, horário
+
+Clinicas:
+id, nome, CNPJ, endereço, telefone, email, horário de funcionamento, lista de funcionários, lista de atendimentos.
+
+Procedimentos:
+id, nome, descrição, valor, duração, idveterinário, idanimal, idatendimento.
+Tutor:
+Id, nome, cpf, email, telefone, id animal.

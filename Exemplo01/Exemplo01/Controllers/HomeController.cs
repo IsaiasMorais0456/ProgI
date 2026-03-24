@@ -3,6 +3,7 @@ using System.Runtime.CompilerServices;
 using Exemplo01.Models;
 using System.Linq; 
 using Microsoft.AspNetCore.Mvc;
+using SaleOrder;
 
 namespace Exemplo01.Controllers
 {
@@ -10,6 +11,24 @@ namespace Exemplo01.Controllers
     {
         public IActionResult Index()
         {
+            SaleOrder.Customer C1 = new SaleOrder.Customer();
+            C1.id = 1;
+            C1.name = "Frodo";
+            C1.Birthdate = new DateTime(2005, 11, 11);
+
+            Console.WriteLine(C1.ToString());
+
+            Console.WriteLine(SaleOrder.Customer.InstanceCount);
+
+            SaleOrder.Customer c2 = new SaleOrder.Customer()
+            {
+                id = 2,
+                name = "João",
+                Birthdate = new DateTime(1624,1,2)
+            };
+
+            Console.WriteLine(c2.ToString());
+            
             return View();
         }
 
@@ -57,6 +76,12 @@ namespace Exemplo01.Controllers
 
 
             return View("Isaias", retorno);
+        }
+
+        public IActionResult Imobiliaria()
+        {
+
+            return View();
         }
         [HttpGet]
         public async Task<IActionResult> Numbers()

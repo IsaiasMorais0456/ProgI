@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="Catalogo/Catalogo.csproj" Id="a3f66986-a899-4250-943d-37cadeaf357b" />
   <Project Path="Exemplo01/Exemplo01.csproj" />
+  <Project Path="SaleOrder/SaleOrder.csproj" Id="19eed35a-1b32-4fb7-b05c-a4e895c81fca" />
 </Solution>

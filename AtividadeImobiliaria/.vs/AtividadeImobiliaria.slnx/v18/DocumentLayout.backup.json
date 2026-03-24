@@ -1,0 +1,135 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\AtividadeImobiliaria\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{40433AAD-7327-4FBA-9056-408B74413C6C}|AtividadeImobiliaria.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o 2026\\prog i\\atividadeimobiliaria\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{40433AAD-7327-4FBA-9056-408B74413C6C}|AtividadeImobiliaria.csproj|solutionrelative:controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{40433AAD-7327-4FBA-9056-408B74413C6C}|AtividadeImobiliaria.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o 2026\\prog i\\atividadeimobiliaria\\views\\home\\imoveis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{40433AAD-7327-4FBA-9056-408B74413C6C}|AtividadeImobiliaria.csproj|solutionrelative:views\\home\\imoveis.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A204B1B3-E50D-4786-93B6-4EE6F9EA4E98}|..\\Catalogo\\Catalogo.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o 2026\\prog i\\catalogo\\imoveis.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A204B1B3-E50D-4786-93B6-4EE6F9EA4E98}|..\\Catalogo\\Catalogo.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o 2026\\prog i\\catalogo\\casa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A204B1B3-E50D-4786-93B6-4EE6F9EA4E98}|..\\Catalogo\\Catalogo.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o 2026\\prog i\\catalogo\\apartamento.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\AtividadeImobiliaria\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Imoveis.cshtml",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\AtividadeImobiliaria\\Views\\Home\\Imoveis.cshtml",
+              "RelativeDocumentMoniker": "Views\\Home\\Imoveis.cshtml",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\AtividadeImobiliaria\\Views\\Home\\Imoveis.cshtml",
+              "RelativeToolTip": "Views\\Home\\Imoveis.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABIAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-24T00:50:33.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\AtividadeImobiliaria\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\AtividadeImobiliaria\\Controllers\\HomeController.cs*",
+              "RelativeToolTip": "Controllers\\HomeController.cs*",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwB0AAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:46:59.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "libman.json",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\AtividadeImobiliaria\\libman.json",
+              "RelativeDocumentMoniker": "libman.json",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\AtividadeImobiliaria\\libman.json",
+              "RelativeToolTip": "libman.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-24T00:45:49.988Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Casa.cs",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Catalogo\\Casa.cs",
+              "RelativeDocumentMoniker": "..\\Catalogo\\Casa.cs",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Catalogo\\Casa.cs",
+              "RelativeToolTip": "..\\Catalogo\\Casa.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:44:52.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Apartamento.cs",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Catalogo\\Apartamento.cs",
+              "RelativeDocumentMoniker": "..\\Catalogo\\Apartamento.cs",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Catalogo\\Apartamento.cs",
+              "RelativeToolTip": "..\\Catalogo\\Apartamento.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:44:15.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Imoveis.cs",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Catalogo\\Imoveis.cs",
+              "RelativeDocumentMoniker": "..\\Catalogo\\Imoveis.cs",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o 2026\\Prog I\\Catalogo\\Imoveis.cs",
+              "RelativeToolTip": "..\\Catalogo\\Imoveis.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-24T00:42:51.651Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

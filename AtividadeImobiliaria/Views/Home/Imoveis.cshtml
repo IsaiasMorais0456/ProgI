@@ -1,0 +1,41 @@
+﻿@using Catalogo
+@model List<Imovel>
+
+@{
+    ViewData["Title"] = "Catálogo de Imóveis";
+}
+
+<h2>Nosso Catálogo</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Título</th>
+            <th>Tipo</th>
+            <th>Negócio</th>
+            <th>Valor</th>
+            <th>Detalhes Específicos</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var imovel in Model)
+        {
+            <tr>
+                <td>@imovel.Titulo</td>
+                <td>@imovel.GetType().Name</td>
+                <td>@imovel.Negocio</td>
+                <td>@imovel.Valor.ToString("C")</td>
+                <td>
+                    @if (imovel is Casa casa)
+                    {
+                        <span>Quintal: @(casa.TemQuintal ? "Sim" : "Não")</span>
+                    }
+                    else if (imovel is Apartamento ap)
+                    {
+                        <span>Andar: @ap.Andar | Condomínio: @ap.ValorCondominio.ToString("C")</span>
+                    }
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

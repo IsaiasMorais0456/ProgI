@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../Catalogo/Catalogo.csproj" />
+  <Project Path="AtividadeImobiliaria.csproj" />
+</Solution>
