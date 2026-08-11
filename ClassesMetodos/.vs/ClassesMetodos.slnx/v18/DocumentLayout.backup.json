@@ -1,34 +1,26 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\429257\\source\\repos\\ClassesMetodos\\",
+  "WorkspaceRootPath": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o\\2026\\Semestre 1\\Prog I\\ClassesMetodos\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4F2575C9-B937-4CB4-A85D-A6880C132582}|Model\\Model.csproj|c:\\users\\429257\\source\\repos\\classesmetodos\\model\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4F2575C9-B937-4CB4-A85D-A6880C132582}|Model\\Model.csproj|solutionrelative:model\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DB201F95-C841-567E-8015-3DB37365BA30}|ClassesMetodos\\ClassesMetodos.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o\\2026\\semestre 1\\prog i\\classesmetodos\\classesmetodos\\views\\customer\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB201F95-C841-567E-8015-3DB37365BA30}|ClassesMetodos\\ClassesMetodos.csproj|solutionrelative:classesmetodos\\views\\customer\\update.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4F2575C9-B937-4CB4-A85D-A6880C132582}|Model\\Model.csproj|c:\\users\\429257\\source\\repos\\classesmetodos\\model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4F2575C9-B937-4CB4-A85D-A6880C132582}|Model\\Model.csproj|solutionrelative:model\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{00C2C25E-B825-4EDD-8F84-569E44298DF3}|Repository\\Repository.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o\\2026\\semestre 1\\prog i\\classesmetodos\\repository\\customerrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00C2C25E-B825-4EDD-8F84-569E44298DF3}|Repository\\Repository.csproj|solutionrelative:repository\\customerrespository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4F2575C9-B937-4CB4-A85D-A6880C132582}|Model\\Model.csproj|c:\\users\\429257\\source\\repos\\classesmetodos\\model\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4F2575C9-B937-4CB4-A85D-A6880C132582}|Model\\Model.csproj|solutionrelative:model\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DB201F95-C841-567E-8015-3DB37365BA30}|ClassesMetodos\\ClassesMetodos.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o\\2026\\semestre 1\\prog i\\classesmetodos\\classesmetodos\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB201F95-C841-567E-8015-3DB37365BA30}|ClassesMetodos\\ClassesMetodos.csproj|solutionrelative:classesmetodos\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4F2575C9-B937-4CB4-A85D-A6880C132582}|Model\\Model.csproj|c:\\users\\429257\\source\\repos\\classesmetodos\\model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4F2575C9-B937-4CB4-A85D-A6880C132582}|Model\\Model.csproj|solutionrelative:model\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{DB201F95-C841-567E-8015-3DB37365BA30}|ClassesMetodos\\ClassesMetodos.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o\\2026\\semestre 1\\prog i\\classesmetodos\\classesmetodos\\views\\customer\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{DB201F95-C841-567E-8015-3DB37365BA30}|ClassesMetodos\\ClassesMetodos.csproj|solutionrelative:classesmetodos\\views\\customer\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4F2575C9-B937-4CB4-A85D-A6880C132582}|Model\\Model.csproj|c:\\users\\429257\\source\\repos\\classesmetodos\\model\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{4F2575C9-B937-4CB4-A85D-A6880C132582}|Model\\Model.csproj|solutionrelative:model\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CB20DFD1-B1E4-4AD4-8F1A-3BB88F6EC38E}|Core\\Core.csproj|c:\\users\\429257\\source\\repos\\classesmetodos\\core\\enums\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CB20DFD1-B1E4-4AD4-8F1A-3BB88F6EC38E}|Core\\Core.csproj|solutionrelative:core\\enums\\enums.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CB20DFD1-B1E4-4AD4-8F1A-3BB88F6EC38E}|Core\\Core.csproj|c:\\users\\429257\\source\\repos\\classesmetodos\\core\\core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{CB20DFD1-B1E4-4AD4-8F1A-3BB88F6EC38E}|Core\\Core.csproj|solutionrelative:core\\core.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{DB201F95-C841-567E-8015-3DB37365BA30}|ClassesMetodos\\ClassesMetodos.csproj|c:\\users\\siga sul\\desktop\\ci\u00EAncia da computa\u00E7\u00E3o\\2026\\semestre 1\\prog i\\classesmetodos\\classesmetodos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DB201F95-C841-567E-8015-3DB37365BA30}|ClassesMetodos\\ClassesMetodos.csproj|solutionrelative:classesmetodos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -37,99 +29,105 @@
       "VerticalTabListWidth": 256,
       "DocumentGroups": [
         {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "DockedWidth": 207,
+          "SelectedChildIndex": 9,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "Enums.cs",
-              "DocumentMoniker": "C:\\Users\\429257\\source\\repos\\ClassesMetodos\\Core\\Enums\\Enums.cs",
-              "RelativeDocumentMoniker": "Core\\Enums\\Enums.cs",
-              "ToolTip": "C:\\Users\\429257\\source\\repos\\ClassesMetodos\\Core\\Enums\\Enums.cs",
-              "RelativeToolTip": "Core\\Enums\\Enums.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAVAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T23:18:17.389Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{40ea2e6b-2121-4bb8-a43e-c83c04b51041}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "Core",
-              "DocumentMoniker": "C:\\Users\\429257\\source\\repos\\ClassesMetodos\\Core\\Core.csproj",
-              "RelativeDocumentMoniker": "Core\\Core.csproj",
-              "ToolTip": "C:\\Users\\429257\\source\\repos\\ClassesMetodos\\Core\\Core.csproj",
-              "RelativeToolTip": "Core\\Core.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-03-30T23:17:24.341Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Order.cs",
-              "DocumentMoniker": "C:\\Users\\429257\\source\\repos\\ClassesMetodos\\Model\\Order.cs",
-              "RelativeDocumentMoniker": "Model\\Order.cs",
-              "ToolTip": "C:\\Users\\429257\\source\\repos\\ClassesMetodos\\Model\\Order.cs",
-              "RelativeToolTip": "Model\\Order.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAHAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T23:07:47.117Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "OrderItem.cs",
-              "DocumentMoniker": "C:\\Users\\429257\\source\\repos\\ClassesMetodos\\Model\\OrderItem.cs",
-              "RelativeDocumentMoniker": "Model\\OrderItem.cs",
-              "ToolTip": "C:\\Users\\429257\\source\\repos\\ClassesMetodos\\Model\\OrderItem.cs",
-              "RelativeToolTip": "Model\\OrderItem.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAADwvx8AAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T23:03:39.199Z",
+              "DocumentIndex": 0,
+              "Title": "Update.cshtml",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o\\2026\\Semestre 1\\Prog I\\ClassesMetodos\\ClassesMetodos\\Views\\Customer\\Update.cshtml",
+              "RelativeDocumentMoniker": "ClassesMetodos\\Views\\Customer\\Update.cshtml",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o\\2026\\Semestre 1\\Prog I\\ClassesMetodos\\ClassesMetodos\\Views\\Customer\\Update.cshtml",
+              "RelativeToolTip": "ClassesMetodos\\Views\\Customer\\Update.cshtml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAFIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-13T18:39:55.375Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "Product.cs",
-              "DocumentMoniker": "C:\\Users\\429257\\source\\repos\\ClassesMetodos\\Model\\Product.cs",
-              "RelativeDocumentMoniker": "Model\\Product.cs",
-              "ToolTip": "C:\\Users\\429257\\source\\repos\\ClassesMetodos\\Model\\Product.cs",
-              "RelativeToolTip": "Model\\Product.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o\\2026\\Semestre 1\\Prog I\\ClassesMetodos\\ClassesMetodos\\Views\\Customer\\Delete.cshtml",
+              "RelativeDocumentMoniker": "ClassesMetodos\\Views\\Customer\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o\\2026\\Semestre 1\\Prog I\\ClassesMetodos\\ClassesMetodos\\Views\\Customer\\Delete.cshtml",
+              "RelativeToolTip": "ClassesMetodos\\Views\\Customer\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-06-13T18:27:11.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o\\2026\\Semestre 1\\Prog I\\ClassesMetodos\\ClassesMetodos\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "ClassesMetodos\\Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o\\2026\\Semestre 1\\Prog I\\ClassesMetodos\\ClassesMetodos\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "ClassesMetodos\\Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAMwGIAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T23:00:21.523Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-13T18:24:04.782Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerRespository.cs",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o\\2026\\Semestre 1\\Prog I\\ClassesMetodos\\Repository\\CustomerRespository.cs",
+              "RelativeDocumentMoniker": "Repository\\CustomerRespository.cs",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o\\2026\\Semestre 1\\Prog I\\ClassesMetodos\\Repository\\CustomerRespository.cs",
+              "RelativeToolTip": "Repository\\CustomerRespository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwBgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-13T18:22:43.669Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "Address.cs",
-              "DocumentMoniker": "C:\\Users\\429257\\source\\repos\\ClassesMetodos\\Model\\Address.cs",
-              "RelativeDocumentMoniker": "Model\\Address.cs",
-              "ToolTip": "C:\\Users\\429257\\source\\repos\\ClassesMetodos\\Model\\Address.cs",
-              "RelativeToolTip": "Model\\Address.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAASAAAAAAAAAA==",
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o\\2026\\Semestre 1\\Prog I\\ClassesMetodos\\ClassesMetodos\\Program.cs",
+              "RelativeDocumentMoniker": "ClassesMetodos\\Program.cs",
+              "ToolTip": "C:\\Users\\Siga Sul\\Desktop\\Ci\u00EAncia da Computa\u00E7\u00E3o\\2026\\Semestre 1\\Prog I\\ClassesMetodos\\ClassesMetodos\\Program.cs",
+              "RelativeToolTip": "ClassesMetodos\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T22:53:43.676Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Customer.cs",
-              "DocumentMoniker": "C:\\Users\\429257\\source\\repos\\ClassesMetodos\\Model\\Customer.cs",
-              "RelativeDocumentMoniker": "Model\\Customer.cs",
-              "ToolTip": "C:\\Users\\429257\\source\\repos\\ClassesMetodos\\Model\\Customer.cs",
-              "RelativeToolTip": "Model\\Customer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-03-30T22:49:25.901Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-06-13T18:06:57.978Z"
             }
           ]
         }

@@ -13,7 +13,7 @@ namespace Core.Enums
             Approved,
             Shipped,
             Delivered,
-            Cancelled
+            Canceled
         }
     }
 }

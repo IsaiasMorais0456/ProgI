@@ -1,43 +1,36 @@
 ﻿namespace Model
 {
-    public class Customer
+    public class Customer : People
     {
-        #region Atribute
+        #region Attributes
+
         public int Id { get; set; }
-        public string? Name { get; set; }
-        public string? LastName { get; set; }
-        public string? Email { get; set; }
-        public string? Phone { get; set; }
-        public Address? HomeAddress { get; set; }
-        public Address ShippingAddress { get; set; } = null!;
+        public string Email { get; set; } = string.Empty;
+        public string Phone { get; set; } = string.Empty;
+
         #endregion
 
         #region Constructors
+
         public Customer()
         {
         }
-        public Customer(int id, string? name, string? lastName, string? email, string? phone, Address? homeAddress, Address shippingAddress)
+
+        public Customer(
+            int id, 
+            string firstName, 
+            string lastName, 
+            string email, 
+            string phone
+        )
         {
             Id = id;
-            Name = name;
+            FirstName = firstName;
             LastName = lastName;
             Email = email;
             Phone = phone;
-            HomeAddress = homeAddress;
-            ShippingAddress = shippingAddress;
         }
-        #endregion
 
-        #region Validation
-
-        public bool Validate()
-        {
-            if (string.IsNullOrWhiteSpace(LastName)) return false;
-            if (string.IsNullOrWhiteSpace(Email)) return false;
-            if (string.IsNullOrWhiteSpace(Phone)) return false;
-
-            return true;
-        }
         #endregion
     }
 }

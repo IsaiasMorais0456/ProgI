@@ -2,17 +2,22 @@
 {
     public class Product
     {
-        #region Properties
+        #region Attributes
         public int Id { get; set; }
-        public string? Name { get; set; }
-        public double Price{ get; set; }
-        #endregion 
+        public string Name { get; set; } = string.Empty;
+        public double Price { get; set; }
+        
+        // Relacionamento com a categoria
+        public int CategoryId { get; set; }
+        public Category Category { get; set; }
+        #endregion
 
         #region Constructors
         public Product()
         {
         }
-        public Product(int id, string? name, double price)
+
+        public Product(int id, string name, double price)
         {
             Id = id;
             Name = name;
@@ -20,17 +25,16 @@
         }
         #endregion
 
+        #region Validations
         /// <summary>
-        /// Valida-se nome é vazio e valor é <= 0
+        /// Valida se nome é vazio e valor <= 0
         /// </summary>
-        /// <returns>Boolean</returns>
-        #region Validation
-
+        /// <returns>boolean</returns>
         public bool Validate()
         {
-            if(string.IsNullOrEmpty(Name)) return false;
+            if(string.IsNullOrWhiteSpace(Name)) return false;
             if (Price <= 0) return false;
-           
+
             return true;
         }
         #endregion

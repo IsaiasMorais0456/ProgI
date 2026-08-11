@@ -1,3 +1,5 @@
+using Repository.Seeds;
+
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
@@ -25,5 +27,8 @@ app.MapControllerRoute(
     pattern: "{controller=Home}/{action=Index}/{id?}")
     .WithStaticAssets();
 
+CustomerSeeds.Seed(); 
+CategorySeeds.Seed();
+ProductSeeds.Seed();
 
 app.Run();

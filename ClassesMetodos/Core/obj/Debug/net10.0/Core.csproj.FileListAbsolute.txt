@@ -1,11 +1,46 @@
-C:\Users\429257\source\repos\ClassesMetodos\Core\bin\Debug\net10.0\Core.deps.json
-C:\Users\429257\source\repos\ClassesMetodos\Core\bin\Debug\net10.0\Core.dll
-C:\Users\429257\source\repos\ClassesMetodos\Core\bin\Debug\net10.0\Core.pdb
-C:\Users\429257\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\Core.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\429257\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\Core.AssemblyInfoInputs.cache
-C:\Users\429257\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\Core.AssemblyInfo.cs
-C:\Users\429257\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\Core.csproj.CoreCompileInputs.cache
-C:\Users\429257\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\Core.dll
-C:\Users\429257\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\refint\Core.dll
-C:\Users\429257\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\Core.pdb
-C:\Users\429257\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\ref\Core.dll
+D:\Unoesc\Programacao I\2026\Atividades\ClassesMetodos\Core\bin\Debug\net10.0\Core.deps.json
+D:\Unoesc\Programacao I\2026\Atividades\ClassesMetodos\Core\bin\Debug\net10.0\Core.dll
+D:\Unoesc\Programacao I\2026\Atividades\ClassesMetodos\Core\bin\Debug\net10.0\Core.pdb
+D:\Unoesc\Programacao I\2026\Atividades\ClassesMetodos\Core\obj\Debug\net10.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+D:\Unoesc\Programacao I\2026\Atividades\ClassesMetodos\Core\obj\Debug\net10.0\Core.AssemblyInfoInputs.cache
+D:\Unoesc\Programacao I\2026\Atividades\ClassesMetodos\Core\obj\Debug\net10.0\Core.AssemblyInfo.cs
+D:\Unoesc\Programacao I\2026\Atividades\ClassesMetodos\Core\obj\Debug\net10.0\Core.csproj.CoreCompileInputs.cache
+D:\Unoesc\Programacao I\2026\Atividades\ClassesMetodos\Core\obj\Debug\net10.0\Core.dll
+D:\Unoesc\Programacao I\2026\Atividades\ClassesMetodos\Core\obj\Debug\net10.0\refint\Core.dll
+D:\Unoesc\Programacao I\2026\Atividades\ClassesMetodos\Core\obj\Debug\net10.0\Core.pdb
+D:\Unoesc\Programacao I\2026\Atividades\ClassesMetodos\Core\obj\Debug\net10.0\ref\Core.dll
+C:\Users\joao\source\repos\ClassesMetodos\Core\bin\Debug\net10.0\Core.deps.json
+C:\Users\joao\source\repos\ClassesMetodos\Core\bin\Debug\net10.0\Core.dll
+C:\Users\joao\source\repos\ClassesMetodos\Core\bin\Debug\net10.0\Core.pdb
+C:\Users\joao\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\joao\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\Core.AssemblyInfoInputs.cache
+C:\Users\joao\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\Core.AssemblyInfo.cs
+C:\Users\joao\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\Core.csproj.CoreCompileInputs.cache
+C:\Users\joao\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\Core.dll
+C:\Users\joao\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\refint\Core.dll
+C:\Users\joao\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\Core.pdb
+C:\Users\joao\source\repos\ClassesMetodos\Core\obj\Debug\net10.0\ref\Core.dll
+C:\Users\Siga Sul\Desktop\Ciência da Computação 2026\Prog I\ClassesMetodos\Core\bin\Debug\net10.0\Core.deps.json
+C:\Users\Siga Sul\Desktop\Ciência da Computação 2026\Prog I\ClassesMetodos\Core\bin\Debug\net10.0\Core.dll
+C:\Users\Siga Sul\Desktop\Ciência da Computação 2026\Prog I\ClassesMetodos\Core\bin\Debug\net10.0\Core.pdb
+C:\Users\Siga Sul\Desktop\Ciência da Computação 2026\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Siga Sul\Desktop\Ciência da Computação 2026\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\Core.AssemblyInfoInputs.cache
+C:\Users\Siga Sul\Desktop\Ciência da Computação 2026\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\Core.AssemblyInfo.cs
+C:\Users\Siga Sul\Desktop\Ciência da Computação 2026\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\Core.csproj.CoreCompileInputs.cache
+C:\Users\Siga Sul\Desktop\Ciência da Computação 2026\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\Core.sourcelink.json
+C:\Users\Siga Sul\Desktop\Ciência da Computação 2026\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\Core.dll
+C:\Users\Siga Sul\Desktop\Ciência da Computação 2026\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\refint\Core.dll
+C:\Users\Siga Sul\Desktop\Ciência da Computação 2026\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\Core.pdb
+C:\Users\Siga Sul\Desktop\Ciência da Computação 2026\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\ref\Core.dll
+C:\Users\Siga Sul\Desktop\Ciência da Computação\2026\Semestre 1\Prog I\ClassesMetodos\Core\bin\Debug\net10.0\Core.deps.json
+C:\Users\Siga Sul\Desktop\Ciência da Computação\2026\Semestre 1\Prog I\ClassesMetodos\Core\bin\Debug\net10.0\Core.dll
+C:\Users\Siga Sul\Desktop\Ciência da Computação\2026\Semestre 1\Prog I\ClassesMetodos\Core\bin\Debug\net10.0\Core.pdb
+C:\Users\Siga Sul\Desktop\Ciência da Computação\2026\Semestre 1\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\Core.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Siga Sul\Desktop\Ciência da Computação\2026\Semestre 1\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\Core.AssemblyInfoInputs.cache
+C:\Users\Siga Sul\Desktop\Ciência da Computação\2026\Semestre 1\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\Core.AssemblyInfo.cs
+C:\Users\Siga Sul\Desktop\Ciência da Computação\2026\Semestre 1\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\Core.csproj.CoreCompileInputs.cache
+C:\Users\Siga Sul\Desktop\Ciência da Computação\2026\Semestre 1\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\Core.sourcelink.json
+C:\Users\Siga Sul\Desktop\Ciência da Computação\2026\Semestre 1\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\Core.dll
+C:\Users\Siga Sul\Desktop\Ciência da Computação\2026\Semestre 1\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\refint\Core.dll
+C:\Users\Siga Sul\Desktop\Ciência da Computação\2026\Semestre 1\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\Core.pdb
+C:\Users\Siga Sul\Desktop\Ciência da Computação\2026\Semestre 1\Prog I\ClassesMetodos\Core\obj\Debug\net10.0\ref\Core.dll
